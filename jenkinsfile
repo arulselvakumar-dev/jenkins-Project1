@@ -13,7 +13,7 @@ pipeline {
                 echo 'Downloading code from GitHub'
 
                 git branch: 'main',
-                    url: 'https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git'
+                    url: 'https://github.com/arulselvakumar-dev/jenkins-Project1.git'
             }
         }
 
