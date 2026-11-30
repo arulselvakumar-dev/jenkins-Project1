@@ -2,7 +2,7 @@ public class App {
 
     public static void main(String[] args) {
 
-        String customer = "Arul";
+        String customer = "Arul Selvakumar";
         double amount = 1000;
         double gstRate = 18;
 
